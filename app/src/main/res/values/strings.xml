@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gestion des étudiants</string>
+    <string name="titre_liste">Liste des étudiants</string>
+    <string name="bouton_ajout">Ajouter un étudiant</string>
+    <string name="reinitialiser">Réinitialiser</string>
+    <string name="message_ajout">L\'étudiant %1$s a été ajouté</string>
+    <string name="message_suppression">L\'étudiant %1$s a été supprimé</string>
+    <string name="message_liste_complete">Tous les étudiants sont ajoutés</string>
+    <string name="titre_details">Détails de l\'étudiant</string>
+    <string name="legende_details">Étudiant sélectionné</string>
+    <string name="nom_indisponible">Nom indisponible</string>
+</resources>
